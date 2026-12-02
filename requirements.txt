@@ -1,0 +1,11 @@
+# HiGLR nodes run on the PyTorch + NumPy that ComfyUI already ships.
+# The default "torch" backend needs nothing extra (works on CPU and CUDA, Windows-friendly).
+#
+# Optional — nicer HuggingFace downloads (cache/resume). Without it, a plain urllib
+# fallback downloads the checkpoints automatically:
+# huggingface_hub>=0.20
+#
+# Optional — the "triton" fast path (up to ~4x faster). Linux + CUDA only, and the
+# kernels target very recent Triton/PyTorch. Leave unset unless you know you have them:
+# triton>=3.8.0
+# torch>=2.14.0

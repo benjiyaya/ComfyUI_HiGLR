@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-higlr"
+description = "HiGLR all-in-one image restoration nodes for ComfyUI (Model Loader + Sampler)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+# torch + numpy are provided by ComfyUI; no hard extra dependencies.
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/dslisleedh/HiGLR"
+Paper = "https://arxiv.org/abs/2611.33636"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI_HiGLR"
+Icon = ""
